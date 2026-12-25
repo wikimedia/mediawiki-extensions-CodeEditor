@@ -1,9 +1,22 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"codeeditor-desc": "[https://ace.c9.io/ Ace editor] ورت تے JavaScript اتے CSS صفحیاں دی نحو نمایاں تدوین",
+	"codeeditor-next-annotation": "اڳلی تشریح تے ونجو",
+	"codeeditor-toolbar-toggle": "کوڈ ایڈیٹر آن/آف کرو",
+	"codeeditor-save-with-errors": "دستاویز وچ غلطیاں ہن۔ کیا تساں یقینی طور تے شائع کرݨ چاہندے ہو؟",
+	"codeeditor-invisibleChars-toggle": "غیر مرئی حروف آن/آف کرو",
+	"codeeditor-lineWrapping-toggle": "لائن لپیٹݨ آن/آف کرو",
+	"codeeditor-searchReplace-toggle": "ڳول اتے بدلݨ آلا مکالمہ آن/آف کرو",
+	"codeeditor-gotoline": "لائن نمبر تے ونجو...",
+	"codeeditor-gotoline-placeholder": "لائن[:کالم]",
+	"codeeditor-gotoline-prompt": "لائن نمبر لکھو",
 	"codeeditor-indent": "حاشیہ",
-	"codeeditor-outdent": "حاشیہ ٻاہر"
+	"codeeditor-outdent": "حاشیہ ٻاہر",
+	"codeeditor-error-title": "انحصار ناکام تھی ڳیا",
+	"codeeditor-error-message": "CodeEditor کوں WikiEditor لوڈ تھیوݨ دی لوڑ ہے۔"
 }
